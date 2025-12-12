@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter - College Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔄 Unit Converter</h1>
+        <p class="subtitle">Convert units with ease!</p>
+
+        <div class="category-section">
+            <label for="category">Select Category:</label>
+            <select id="category" onchange="changeCategory()">
+                <option value="length">Length</option>
+                <option value="weight">Weight</option>
+                <option value="temperature">Temperature</option>
+                <option value="volume">Volume</option>
+                <option value="time">Time</option>
+            </select>
+        </div>
+
+        <div class="conversion-section">
+            <div class="unit-group">
+                <label for="fromUnit">From:</label>
+                <select id="fromUnit"></select>
+            </div>
+
+            <button class="swap-btn" onclick="swapUnits()" title="Swap units">⇄</button>
+
+            <div class="unit-group">
+                <label for="toUnit">To:</label>
+                <select id="toUnit"></select>
+            </div>
+        </div>
+
+        <div class="input-section">
+            <label for="inputValue">Enter Value:</label>
+            <input type="number" id="inputValue" placeholder="Enter value to convert" step="any">
+        </div>
+
+        <button class="convert-btn" onclick="convert()">Convert</button>
+
+        <div class="result-section">
+            <div class="result-label">Result:</div>
+            <div class="result-value" id="result">-</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
